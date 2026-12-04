@@ -1,0 +1,8 @@
+node_modules
+data
+dist
+*.db
+*.db-wal
+*.db-shm
+secret.txt
+.env
